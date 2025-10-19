@@ -1,0 +1,24 @@
+nav {
+  display: flex;
+  flex-direction: row; /*direção do flex row ou column*/
+  justify-content: space-between; /*distribuindo elementos*/
+  align-items: center; /*alinha eixo colunm ao center*/
+  line-height: 0;
+  padding-block: 20px; /*padding do nav e body*/
+
+  background-color: var(--surface-color);
+}
+
+nav ul {
+  list-style: none; /*retira o ponto que tem em toda lista*/
+  display: flex; /*informa o formato flex para organização dos itens*/
+  align-items: center; /*alinha eixo colunm ao center*/
+  padding-block: 8px; /*padding dos itens e o nav*/
+  gap: 24px; /* espaço entre os itens*/
+}
+
+nav #perfil-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%; /*borda redonda na img perfil*/
+}
