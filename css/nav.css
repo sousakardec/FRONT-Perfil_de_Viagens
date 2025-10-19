@@ -9,6 +9,13 @@ nav {
   background-color: var(--surface-color);
 }
 
+nav #logo {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  font-weight: 800;
+}
+
 nav ul {
   list-style: none; /*retira o ponto que tem em toda lista*/
   display: flex; /*informa o formato flex para organização dos itens*/
