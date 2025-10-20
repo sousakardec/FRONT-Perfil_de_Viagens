@@ -1,0 +1,9 @@
+footer {
+  display: flex;
+  gap: 24px;
+  padding-block: 24px;
+}
+
+footer span:nth-child(1) {
+  margin-right: auto; /* alterando para auto a margem do segundo span para que fique alinhado a direita */
+}
